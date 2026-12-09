@@ -37,20 +37,75 @@
     <!-- End quiz element -->
 
     <!-- Add more quiz elements here -->
-
-
-
-    <div class="container d-flex justify-content-center">
-      <button id="show-result" class="btn btn-success my-4">Show Results</button>
-    </div>    
-    <!-- Output the result here -->
-    <div class="container d-flex justify-content-center">
-      <div id="result-container" class="card p-4 mb-4" style="width: 75%; display: none;">
-        <h3>Your Result:</h3>
-        <p id="result-text"></p>
+<div class="container d-flex justify-content-center" id="question-2">
+  <div class="card my-4 p-4 question-block" style="width: 75%;">
+    <h4 class="mb-3">How do you like to train?</h4>
+    <div class="row g-2">
+      <div class="col-6">
+        <button class="btn btn-outline-primary w-100 answer-btn" data-answer="A">With a team</button>
+      </div>
+      <div class="col-6">
+        <button class="btn btn-outline-primary w-100 answer-btn" data-answer="B">Alone</button>
+      </div>
+      <div class="col-6">
+        <button class="btn btn-outline-primary w-100 answer-btn" data-answer="C">With friends</button>
+      </div>
+      <div class="col-6">
+        <button class="btn btn-outline-primary w-100 answer-btn" data-answer="D">At my own pace</button>
       </div>
     </div>
-    
+  </div>
+</div>
+
+<div class="container d-flex justify-content-center" id="question-3">
+  <div class="card my-4 p-4 question-block" style="width: 75%;">
+    <h4 class="mb-3">What is your biggest strength?</h4>
+    <div class="row g-2">
+      <div class="col-6">
+        <button class="btn btn-outline-primary w-100 answer-btn" data-answer="A">Speed</button>
+      </div>
+      <div class="col-6">
+        <button class="btn btn-outline-primary w-100 answer-btn" data-answer="B">Endurance</button>
+      </div>
+      <div class="col-6">
+        <button class="btn btn-outline-primary w-100 answer-btn" data-answer="C">Power</button>
+      </div>
+      <div class="col-6">
+        <button class="btn btn-outline-primary w-100 answer-btn" data-answer="D">Consistency</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container d-flex justify-content-center" id="question-4">
+  <div class="card my-4 p-4 question-block" style="width: 75%;">
+    <h4 class="mb-3">What is your main goal?</h4>
+    <div class="row g-2">
+      <div class="col-6">
+        <button class="btn btn-outline-primary w-100 answer-btn" data-answer="A">Winning medals</button>
+      </div>
+      <div class="col-6">
+        <button class="btn btn-outline-primary w-100 answer-btn" data-answer="B">Staying healthy</button>
+      </div>
+      <div class="col-6">
+        <button class="btn btn-outline-primary w-100 answer-btn" data-answer="C">Breaking records</button>
+      </div>
+      <div class="col-6">
+        <button class="btn btn-outline-primary w-100 answer-btn" data-answer="D">Personal improvement</button>
+      </div>
+    </div>
+  </div>
+</div>
+   <div class="container d-flex justify-content-center">
+  <button id="show-result" class="btn btn-success my-4">Show Results</button>
+</div>
+
+<div class="container d-flex justify-content-center">
+  <div id="result-container" class="card p-4 mb-4" style="width: 75%; display: none;">
+    <h3>Your Result:</h3>
+    <p id="result-text"></p>
+  </div>
+</div> 
     <!-- Connect to your script file here -->
      <script src = "./js/script.js"></script>
 </body>
